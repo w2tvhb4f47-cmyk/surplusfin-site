@@ -42,13 +42,17 @@
   receive it.</p>
 
   <h2>Network use</h2>
-  <p>The app works fully offline. Two optional features, both off by default and both
-  enabled only by you, make outbound requests for <strong>public reference data</strong>:</p>
+  <p>The app works fully offline. Three optional features, used only when you turn them
+  on or tap them, make outbound requests for <strong>public reference data</strong>:</p>
   <ul>
     <li><strong>Exchange rates</strong> are fetched from the <strong>National Bank of
     Poland (NBP)</strong> using a fixed public address identical for every user. The
     request carries only the IP address inherent to any internet request and nothing
     user-specific.</li>
+    <li><strong>Inflation figures</strong> are downloaded from <strong>Statistics Poland
+    (GUS, stat.gov.pl)</strong> only when you tap &ldquo;Download new inflation data&rdquo;, from a
+    fixed public address identical for every user. The request carries only the IP
+    address inherent to any internet request and nothing user-specific.</li>
     <li><strong>Stock quotes</strong> are fetched from <strong>Yahoo Finance</strong>. To
     get a price, the app sends the <strong>ticker symbols you hold</strong> (e.g.
     <code>MU.US</code>) and your request carries your <strong>IP address</strong>. Yahoo
@@ -56,8 +60,8 @@
     ourselves, and use the response only to show the current price. This feature is
     <strong>off by default</strong> and you enable it explicitly.</li>
   </ul>
-  <p>Both integrations are optional. The app is fully functional with prices and rates
-  entered by hand, so with them switched off nothing about your holdings leaves the
+  <p>All of them are optional. The app is fully functional with prices, rates and
+  inflation entered by hand, so with them switched off nothing about your holdings leaves the
   device. No account, name, email, or financial figure is ever transmitted.</p>
 
   <h2>Purchases</h2>
